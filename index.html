@@ -18,7 +18,14 @@ section{position:relative;background:linear-gradient(110deg,#eeeefe,#eeedff 62%,
 <path d="M49 191l-17 6m23 7-11 14m309-41 21-7m-19 21 13 4" fill="none"/><circle cx="201" cy="23" r="6" fill="#ff8c80"/></g></svg>
 <h1>Everyday tools.<br><b>Made simple.</b></h1><p>39 free tools for creators and everyday tasks. No sign-up.</p>
 <label class=search><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M14 14l7 7"/></svg><input type=search id=q aria-label="Search tools" placeholder="Search tools, e.g. YouTube or TikTok"><kbd>/</kbd></label></section>
-<div class=row><h2 id=heading>All tools</h2><div id=cats></div></div><div id=grid></div></main>
+<div class=row><h2 id=heading>All tools</h2><div id=cats></div></div><div id=grid></div><aside aria-label="Advertisement" style="margin:0 0 24px;background:white;border:1px solid #e4e7f0;border-radius:16px;padding:12px">
+<div class="row" style="justify-content:space-between;margin:0 4px 8px"><small>Advertisement</small><a style="font-weight:600;font-size:14px;color:#5742ce" href="https://arwf.org/4/cec145874ccd8cb3ea8cd0f0130f46a1" target="_blank" rel="sponsored nofollow noopener noreferrer">Sponsored offer ↗</a></div>
+<iframe title="Sponsored content" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" style="border:0;width:100%;display:block;height:clamp(165px,22vw,265px)" srcdoc='<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;font:14px system-ui}</style></head><body>
+<script data-cfasync="false" src="https://afders.org/1/4f404a5fb7b5c7d50434c8761b62808a"></script>
+<script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/fc7fb912f3a998085764a162c70b37e6"></script>
+<div id="container-fc7fb912f3a998085764a162c70b37e6"></div>
+<script data-cfasync="false" src="https://bicea.org/14/128c75ab401da6a579c2b71246b86635"></script>
+</body></html>'></iframe></aside></main>
 <footer><div><strong style="margin-right:auto">© 2026 Toolberry</strong><button onclick="info(1)">Privacy</button><button onclick="info(2)">How to use</button></div></footer>
 <dialog id=box><button id=close aria-label=Close>×</button><h2 id=nameBox></h2><div id=panel></div></dialog><script>
 const $=id=>document.getElementById(id), groups=['All','Image','Text','Calculators','Developer'],tools=[
@@ -212,7 +219,7 @@ const box=$('box'),panel=$('panel')
 $('close').onclick=()=>box.close()
 box.onclose=()=>{panel.replaceChildren();document.title=base;history.replaceState(null,'',location.pathname+location.search)}
 function openBox(title,body){$('nameBox').textContent=title;panel.innerHTML=body;box.showModal()}
-function info(i){openBox(['About Toolberry','Privacy','How to use'][i],'<p>'+['Toolberry is a collection of free tools for everyday work. Edit an image for a listing, check the length of a post or tidy a block of code. No account required.','Your inputs stay in this tab. Toolberry stores saved tool IDs in local storage on this browser. Unstar them to remove them. Audio tools load the LAME encoder from jsDelivr, which receives a browser request but no media files. GitHub Pages serves the site and may log requests including IP addresses.','Search by name or filter by category. Select a tool, enter your data and copy or download the result. Use the star to save a shortcut on this device. Share the address of an open tool to send a link without your inputs.'][i]+'</p>')}
+function info(i){openBox(['About Toolberry','Privacy','How to use'][i],'<p>'+['Toolberry is a collection of free tools for everyday work. Edit an image for a listing, check the length of a post or tidy a block of code. No account required.','Tools process your inputs locally. Third-party ads from Adsterra may receive your IP address, browser details and ad interactions, and may use cookies. Sponsored links and ads can open external sites. Toolberry stores saved tool IDs in local storage on this browser. Unstar them to remove them. Audio tools load the LAME encoder from jsDelivr, which receives a browser request but no media files. GitHub Pages serves the site and may log requests including IP addresses.','Search by name or filter by category. Select a tool, enter your data and copy or download the result. Use the star to save a shortcut on this device. Share the address of an open tool to send a link without your inputs.'][i]+'</p>')}
 function route(){
 let i=tools.findIndex(t=>slug(t[0])===location.hash.slice(1))
 if(i<0)return box.close()
