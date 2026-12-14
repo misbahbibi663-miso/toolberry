@@ -1,0 +1,108 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Toolberry — Free Online Image, Text & Calculator Tools</title><meta name=description content="Resize and compress images, count words, format JSON and calculate percentages. 16 free tools that work in your browser without an account.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192342;background:#fafbfe;font:16px/1.5 system-ui,sans-serif}header,footer{background:white;border-bottom:1px solid #e6e9f3}main,nav,footer div{width:min(1120px,91%);margin:auto}nav,footer div,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{height:78px}a,button{cursor:pointer;text-decoration:none;color:inherit;font:inherit}button{border:0;background:none;padding:0;font-weight:600}nav button,footer button{font-size:14px}nav button:hover,footer button:hover{color:#5748ef}.brand{display:flex;align-items:center;gap:9px;font-size:24px;letter-spacing:-1px;font-weight:850;margin-right:auto}.brand svg{width:37px}nav button:last-child{background:#f1efff;color:#5842ce;padding:10px 15px;border-radius:12px;margin-left:14px}
+section{position:relative;background:linear-gradient(110deg,#eeeefe,#eeedff 62%,#e4e2ff);border-radius:28px;margin:32px 0 38px;padding:48px;overflow:hidden}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.2vw,58px);line-height:1.08;letter-spacing:-.055em;font-weight:820}b{color:#6149ec}p{color:#606986}section p{margin:15px 0 26px;font-size:17px}section>svg{position:absolute;width:36%;right:3%;top:5%;height:90%}label.search{display:flex;width:min(535px,60%);align-items:center;gap:12px;background:white;padding:0 17px;border-radius:15px;box-shadow:0 6px 22px #48369a10;color:#707895;height:60px}.search input{border:none;min-width:0;flex:1;font:inherit;outline:none}.search:focus-within{box-shadow:0 0 0 3px #9386ff}kbd{border:1px solid #dee2ed;border-radius:6px;padding:2px 8px}h2{letter-spacing:-1px;font-size:27px;margin-right:auto}#cats{display:flex;gap:7px;overflow:auto;padding:3px 0}#cats button{white-space:nowrap;border:1px solid #e1e4ee;padding:8px 16px;background:white;border-radius:24px;font-size:14px;color:#535c75}#cats .on,.primary{background:#6048eb;color:white;border-color:transparent}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0 60px}article{position:relative;border:1px solid #e4e7f0;background:white;border-radius:19px;transition:.18s;box-shadow:0 3px 9px #12245903}article:hover{transform:translateY(-3px);border-color:#b3abfc;box-shadow:0 8px 22px #3427880c}article a{display:block;padding:23px}article button{position:absolute;right:15px;top:17px;padding:7px;color:#9098af}article button[aria-pressed=true]{color:#ed9a12}svg{vertical-align:middle}i{display:grid;place-items:center;width:49px;height:49px;border-radius:15px}h3{margin:16px 0 5px;letter-spacing:-.5px;font-size:19px}article p,footer{font-size:14px}footer div{padding:28px 0}dialog{width:min(540px,94%);border:none;border-radius:22px;color:inherit;padding:30px}dialog::backdrop{background:#14193a88;backdrop-filter:blur(4px)}dialog p{margin:12px 0}dialog input,textarea,select,output{display:block;width:100%;padding:12px;border:1px solid #dadeec;border-radius:10px;font:inherit;margin:5px 0 15px;background:white;color:inherit}textarea{height:135px;resize:vertical}output{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f4ff;max-height:32vh;overflow:auto;margin-top:16px}output:empty{display:none}.primary{padding:11px 18px;border-radius:10px;display:inline-block;font-weight:600}dialog img{max-width:100%;max-height:180px;display:block;margin:12px auto}#close{float:right;font-size:25px;width:34px}small{color:#65708b}
+@media(max-width:920px){#grid{grid-template-columns:repeat(2,1fr)}section{padding:32px}section p{max-width:58%}}@media(max-width:690px){nav{height:66px}nav button:last-child{margin:0;padding:8px}.brand{font-size:20px}section{padding:25px 20px;margin:16px 0 24px;border-radius:20px}section>svg{width:36%;top:4px;height:135px;right:1%}section p{max-width:none;font-size:14px;margin:22px 0 15px}h1{font-size:clamp(26px,7vw,36px);max-width:65%}h1 b{display:block}label.search{width:100%;height:51px}#grid{grid-template-columns:1fr;gap:12px;margin-top:12px}article a{padding:18px 48px 18px 82px}article i{position:absolute;left:17px;top:19px}h3{margin:0 0 3px}#cats{width:100%}kbd{display:none}nav{gap:8px}}
+</style>
+<header><nav><a class=brand href="./"><svg viewBox="0 0 40 40" fill="#6048eb"><path d="M19 12Q8 12 9 1Q20 1 19 12M21 12Q21 1 34 2Q32 13 21 12" fill="#18b98a"/><circle cx="12" cy="21" r="10"/><circle cx="28" cy="21" r="10"/><circle cx="20" cy="30" r="10"/></svg>Toolberry</a><button onclick="info(0)">About</button><button id=favs>☆ Saved</button></nav></header>
+<main><section>
+<svg viewBox="0 0 400 280" aria-hidden="true">
+<ellipse cx="208" cy="254" rx="140" ry="13" fill="#c8c4fa"/>
+<g stroke="#222456" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#8874ff" d="M60 134L143 99 341 120 271 167Z"/><path fill="#4933b0" d="M60 134L143 99 341 120 271 221 90 219Z"/>
+<g transform="rotate(-21 129 127)"><rect x="109" y="24" width="43" height="156" rx="5" fill="#ffd04e"/><path d="M110 42h19m-19 14h10m-10 14h19m-19 14h10m-10 14h19m-19 14h10"/></g>
+<g transform="rotate(23 278 100)"><path fill="#ff856f" d="M258 163V50L274 16 290 50V163Z"/><path fill="#ffdfae" d="M258 50L274 16 290 50Z"/><path d="M270 28h8L274 16Z" fill="#222456"/><path d="M274 52v90"/></g>
+<g transform="rotate(9 211 110)"><rect x="150" y="56" width="113" height="111" rx="13" fill="white"/><rect x="161" y="67" width="91" height="78" rx="6" fill="#83dcff"/><circle cx="185" cy="86" r="9" fill="#ffdc59"/><path fill="#48d8ab" d="M162 135l28-30 14 13 22-26 26 29v24h-90Z"/></g>
+<path fill="#4c37bd" d="M270 158L341 120 333 218Q333 226 324 230L262 259Z"/><path fill="#7861fa" d="M60 134L271 156 264 250Q263 261 251 260L86 241Q72 239 71 228Z"/><path d="M63 161L269 184 339 148" fill="none"/><path d="M83 180L88 224 117 227" stroke="#ad9fff" fill="none"/><path d="M141 168l45 5-2 28-40-5Z" fill="#ffd250"/><path d="M157 183l13 2"/>
+<path fill="#ffd754" d="M47 52q2 25 23 27-21 3-23 27-4-24-24-27 20-3 24-27M353 50q2 18 17 20-15 3-17 19-3-16-17-19 14-2 17-20"/>
+<path d="M49 191l-17 6m23 7-11 14m309-41 21-7m-19 21 13 4" fill="none"/><circle cx="201" cy="23" r="6" fill="#ff8c80"/></g></svg>
+<h1>Everyday tools.<br><b>Made simple.</b></h1><p>Free online tools for quick tasks. No sign-up, no uploads.</p>
+<label class=search><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M14 14l7 7"/></svg><input type=search id=q aria-label="Search tools" placeholder="Search tools, e.g. image compressor"><kbd>/</kbd></label></section>
+<div class=row><h2 id=heading>All tools</h2><div id=cats></div></div><div id=grid></div></main>
+<footer><div><strong style="margin-right:auto">© 2026 Toolberry</strong><button onclick="info(1)">Privacy</button><button onclick="info(2)">How to use</button></div></footer>
+<dialog id=box><button id=close aria-label=Close>×</button><h2 id=nameBox></h2><div id=panel></div></dialog><script>
+const $=id=>document.getElementById(id), groups=['All','Image','Text','Calculators','Developer'],tools=[
+['Image Compressor',1,'Shrink photos into smaller JPEG files.','M3 9h6V3m12 6h-6V3M3 15h6v6m12-6h-6v6M3 3l6 6m12-6-6 6M3 21l6-6m12 6-6-6'],
+['Word Counter',2,'Count words, characters and reading time.','M3 5h18M3 10h12M3 15h18M3 20h9'],
+['Percentage Calculator',3,'Find a percentage of any number.','M5 19L19 5M9 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0'],
+['JSON Formatter',4,'Format, validate or minify JSON data.','M9 3Q6 3 6 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3M15 3q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3'],
+['Image Resizer',1,'Change width and keep the original ratio.','M10 4H4v16h16v-6M13 11l8-8m-7 0h7v7'],
+['Case Converter',2,'Switch between uppercase and lowercase.','M2 19L8 5l6 14M4 14h8m10 5v-8m0 4a3.5 4 0 1 1-7 0 3.5 4 0 1 1 7 0'],
+['Image Converter',1,'Convert photos to PNG, JPEG or WebP.','M3 4h18v16H3ZM3 17l6-6 4 4 3-3 5 5M16 8h.1'],
+['Discount Calculator',3,'Check savings and the final sale price.','M3 3h10l9 9-10 10-9-9ZM8 8h.1'],
+['URL Encoder',4,'Encode or decode a URL component.','M9 8l3-3a5 5 0 0 1 7 7l-3 3M8 9l-3 3a5 5 0 0 0 7 7l3-3M9 15l6-6'],
+['Remove Duplicate Lines',2,'Keep only the first copy of each line.','M4 5h16M4 11h10M4 17h6m4 0 3 3 5-7'],
+['Length Converter',3,'Convert metric and imperial distances.','M2 16L16 2l6 6L8 22ZM6 12l3 3m1-7 2 2m2-6 3 3'],
+['Base64 Converter',4,'Encode and decode UTF-8 text.','M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18'],
+['Text Reverser',2,'Reverse text by character or word.','M9 4l-7 7 7 7M2 11h13q6 0 6 9'],
+['Temperature Converter',3,'Switch between Celsius and Fahrenheit.','M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0M12 10v7'],
+['Slug Generator',2,'Turn titles into clean URL slugs.','M4 8h16M4 16h16M10 3L7 21M17 3l-3 18'],
+['UUID Generator',4,'Create a random version 4 identifier.','M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3Zm11 0h3v3h4v4m-7 0h1']
+],slug=s=>s.toLowerCase().replaceAll(' ','-'),svg=(d,r=25,f='none')=>'<svg width="'+r+'" height="'+r+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="'+f+'"><path d="'+d+'"/></svg>'
+let cat=0,saved=false,stars=new Set(),base=document.title
+try{stars=new Set(JSON.parse(localStorage.berries||'[]'))}catch{}
+function render(){
+$('heading').textContent=saved?'Saved tools':'All tools'
+$('favs').textContent=saved?'All tools':'☆ Saved'
+$('cats').innerHTML=groups.map((g,i)=>'<button class="'+(cat===i?'on':'')+'" onclick="cat='+i+';render()">'+g+'</button>').join('')
+$('grid').innerHTML=tools.map(([n,g,p,d],i)=>{
+if(saved&&!stars.has(i)||cat&&cat!==g||!(n+' '+p+' '+groups[g]).toLowerCase().includes($('q').value.trim().toLowerCase()))return ''
+let color=['6747ec','07876e','dd6a22','3670e3','d24882','9451db'][i%6]
+return '<article><a href="#'+slug(n)+'"><i style="color:#'+color+';background:#'+color+'17">'+svg(d)+'</i><h3>'+n+'</h3><p>'+p+'</p></a><button aria-label="Save '+n+'" aria-pressed="'+stars.has(i)+'" onclick="star('+i+')">'+svg('M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z',20,stars.has(i)?'currentColor':'none')+'</button></article>'}).join('')||'<p>'+(saved&&!stars.size?'Tap a star to save a tool here.':'No matches. Try another search or category.')+'</p>'
+}
+function star(i){stars.has(i)?stars.delete(i):stars.add(i);try{localStorage.berries=JSON.stringify([...stars])}catch{}render()}
+$('q').oninput=render;$('favs').onclick=()=>{saved=!saved;cat=0;$('q').value='';render()}
+onkeydown=e=>{if(e.key==='/'&&!$('box').open&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}}
+render()
+const box=$('box'),panel=$('panel')
+$('close').onclick=()=>box.close()
+box.onclose=()=>{panel.replaceChildren();document.title=base;history.replaceState(null,'',location.pathname+location.search)}
+function openBox(title,body){$('nameBox').textContent=title;panel.innerHTML=body;box.showModal()}
+function info(i){openBox(['About Toolberry','Privacy','How to use'][i],'<p>'+['Toolberry is a collection of free tools for everyday work. Edit an image for a listing, check the length of a post or tidy a block of code. No account required.','Your inputs stay in this tab. Toolberry stores saved tool IDs in local storage on this browser. Unstar them to remove them. GitHub Pages serves the site and may log requests including IP addresses.','Search by name or filter by category. Select a tool, enter your data and copy or download the result. Use the star to save a shortcut on this device. Share the address of an open tool to send a link without your inputs.'][i]+'</p>')}
+function route(){
+let i=tools.findIndex(t=>slug(t[0])===location.hash.slice(1))
+if(i<0)return box.close()
+let [n,g,p]=tools[i],num=(l,id='a')=>'<label>'+l+'<input type=number step=any required id='+id+'></label>',opts=a=>a?'<select aria-label="Mode" id=m>'+a.map(x=>'<option>'+x+'</option>').join('')+'</select>':''
+document.title=n+' Online — Toolberry'
+let settings={0:['Low quality · 40%','Balanced · 70%','High quality · 90%'],3:['Format','Minify'],5:['UPPERCASE','lowercase'],6:['PNG','JPEG','WebP'],8:['Encode','Decode'],10:['Meters','Kilometers','Miles','Feet','Inches','Centimeters'],11:['Encode','Decode'],12:['Characters','Words'],13:['Celsius to Fahrenheit','Fahrenheit to Celsius']}[i]
+openBox(n,'<p>'+p+'</p><form id=form>'+(g===1?'<input required type=file id=a accept="image/png,image/jpeg,image/webp"><small>PNG, JPEG or WebP. JPEG uses a white background.</small><p id=meta></p>'+(i===4?num('Width in pixels','b'):''):g===3?num(i===2?'Percentage':i===7?'Original price':'Value')+(i===2||i===7?num(i===2?'Of number':'Discount (%)','b'):''):i===15?'':'<textarea required id=a aria-label="Input text" placeholder="Paste or type here"></textarea>')+(i===10?'Input unit':'')+opts(settings)+'<button class=primary>'+(g===1?'Process image':i===15?'Generate UUID':g===3?'Calculate':i===1?'Count words':'Convert')+'</button></form><output id=result aria-live=polite></output><div id=actions></div>')
+const a=$('a'),out=$('result'),actions=$('actions'),m=$('m')
+if(i===0)m.selectedIndex=1
+if(g===1)a.onchange=async()=>{actions.replaceChildren();out.textContent='';$('meta').textContent='';try{let pic=await createImageBitmap(a.files[0]);$('meta').textContent=pic.width+' × '+pic.height+' px';if(i===4)$('b').value=pic.width;pic.close()}catch{out.textContent='Choose a supported image.'}}
+async function run(e){
+e?.preventDefault();actions.replaceChildren();out.textContent=''
+let x=a?.value,y=$('b')?.valueAsNumber,k=m?.selectedIndex,r,fmt=v=>Number(v.toPrecision(12))
+try{
+if(g===1){
+let f=a.files[0],pic=await createImageBitmap(f),c=document.createElement('canvas'),width=i===4?y:pic.width,height=Math.max(1,Math.round(pic.height*width/pic.width))
+if(!Number.isInteger(width)||width<1||width*height>32000000||Math.max(width,height)>16000){pic.close();throw Error('Use a positive whole width and keep the result below 32 megapixels and 16,000 pixels per side.')}
+c.width=width;c.height=height;let ctx=c.getContext('2d'),type=i===0?'image/jpeg':i===4?'image/png':'image/'+m.value.toLowerCase()
+if(type==='image/jpeg'){ctx.fillStyle='white';ctx.fillRect(0,0,width,height)}
+ctx.drawImage(pic,0,0,width,height);pic.close()
+let blob=await new Promise(resolve=>c.toBlob(resolve,type,[.4,.7,.9][k]))
+if(!blob||blob.type!==type)throw Error('Format unavailable. Try PNG or a smaller size.')
+let url=URL.createObjectURL(blob),kb=o=>(o.size/1024).toFixed(1)+' KB'
+out.textContent=width+' × '+height+' px · '+kb(f)+' → '+kb(blob)+(i===0&&blob.size>=f.size?' · Try lower quality.':'')
+actions.innerHTML='<img alt="Result preview" src="'+url+'"><a class=primary href="'+url+'" download="toolberry.'+type.split('/')[1]+'">Download image</a>';box.addEventListener('close',()=>URL.revokeObjectURL(url),{once:true});return}
+if(g===3)x=Number(x)
+switch(i){
+case 1:{let count=x.trim()?x.trim().split(/\s+/).length:0;r=count+' words · '+[...x].length+' characters · '+Math.ceil(count/220)+' min read';break}
+case 2:r=fmt(x*y/100);break
+case 3:r=JSON.stringify(JSON.parse(x),null,k?0:2);break
+case 5:r=k?x.toLowerCase():x.toUpperCase();break
+case 7:if(x<0||y<0||y>100)throw Error('Use a non-negative price and a discount from 0 to 100%.');r='Final price '+(x*(1-y/100)).toFixed(2)+' · Save '+(x*y/100).toFixed(2);break
+case 8:r=k?decodeURIComponent(x):encodeURIComponent(x);break
+case 9:r=[...new Set(x.split('\n'))].join('\n');break
+case 10:{let units=[1,1000,1609.344,.3048,.0254,.01];r=settings.map((u,j)=>u+'  '+fmt(x*units[k]/units[j])).join('\n');break}
+case 11:r=k?new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(x),c=>c.charCodeAt(0))):btoa(Array.from(new TextEncoder().encode(x),v=>String.fromCharCode(v)).join(''));break
+case 12:r=k?x.trim().split(/\s+/).reverse().join(' '):[...new Intl.Segmenter().segment(x)].reverse().map(v=>v.segment).join('');break
+case 13:r=k?fmt((x-32)*5/9)+' °C':fmt(x*1.8+32)+' °F';break
+case 14:r=x.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-|-$/g,'');break
+case 15:r=crypto.randomUUID()}
+if(r==='')throw Error('No output. Try a different input.')
+out.textContent=r;actions.innerHTML='<button>Copy result</button>';actions.firstChild.onclick=async ev=>{try{await navigator.clipboard.writeText(String(r));ev.target.textContent='Copied!'}catch{ev.target.textContent='Select the result to copy manually'}}
+}catch(err){out.textContent=err.message}}
+$('form').onsubmit=run;if(i===1)a.oninput=()=>run();if(i===15)run()
+}
+onhashchange=route;route()
+</script></html>
